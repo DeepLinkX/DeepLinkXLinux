@@ -1,5 +1,5 @@
 name: deeplink_x_linux
-description: "Linux implementation of the deeplink_x plugin."
+description: "Linux implementation of deeplink_x for Flutter. Opens external URLs and web fallbacks using the desktop URL handler."
 version: 0.2.0
 
 repository: https://github.com/DeeplinkX/DeeplinkXLinux
