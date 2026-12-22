@@ -1,3 +1,9 @@
+## 0.2.1
+
+### Added
+
+* Resolve Proton Mail through its desktop entry and use GIO to open the app or hand a mailto URI to that specific client.
+
 ## 0.2.0
 
 ### Breaking Changes
