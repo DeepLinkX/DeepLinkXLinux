@@ -23,6 +23,7 @@ analyzer:
     - "**/*.freezed.dart"
     - "lib/generated/**"
     - build/**
+    - linux/**
 
 linter:
   rules:
